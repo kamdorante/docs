@@ -12,6 +12,8 @@ article: false
 
 Ventana para gestionar órdenes de trabajo. Una orden de trabajo es un proyecto de tipo especial que permite registrar y controlar trabajos específicos a realizar, con seguimiento de materiales, recursos y costos asociados.
 
+> Esta información también puede consultarse y gestionarse desde la interfaz ágil [Orden de Trabajo (Forma)](./work-order-form), que permite crear fases y líneas, definir proveedores y generar compras desde [Necesidades de Proyecto](./project-needs).
+
 ## Acceso
 
 Menú: Gestión de Ventas → Proyectos → Orden de Trabajo

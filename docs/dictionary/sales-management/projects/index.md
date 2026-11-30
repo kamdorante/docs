@@ -22,6 +22,8 @@ Documentación de referencia del diccionario de aplicación para la subcategorí
 - [Presupuesto de Proyecto](project-budget)
 - [Información del Proyecto](project-info)
 - [Orden de Trabajo](work-order)
+- [Orden de Trabajo (Forma)](work-order-form)
+- [Necesidades de Proyecto](project-needs)
 
 ## Navegadores
 
