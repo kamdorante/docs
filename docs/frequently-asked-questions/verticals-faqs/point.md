@@ -66,6 +66,18 @@ Para poder realizar un cobro en ‘Efectivo’, cuando en el contexto no hay un 
 
 Dicha cuenta bancaria será la utilizada para realizar el Pago/Cobro.
 
+### ¿Se pueden usar varios procesadores de pago (Fiserv, Getnet, etc.) en una misma caja?
+
+Sí. Se crea un método de pago en **Métodos de Pago de Tienda** por cada terminal física, con su código y su procesador, y se asigna a la caja desde **Terminal PDV** → pestaña **Asignación de Formas de Pago**. Al cobrar, se elige el método del dispositivo con el que paga el cliente y el cobro guarda el procesador utilizado. Ver [Múltiples Procesadores de Pago en el Punto de Venta](/dictionary/pdv-management/multiple-payment-processors).
+
+### ¿Por qué no me deja cerrar la caja si cobré con un procesador de pago?
+
+Cada dispositivo se cierra de forma individual. Si quedan cierres de dispositivo abiertos, el sistema no permite el cierre de caja. En el **Cierre de Pago en Línea** aparece la lista de **Procesadores de Pagos a cerrar**: cerrar cada uno y luego repetir el cierre de caja.
+
+### ¿Cómo se liquidan por separado los cobros de cada procesador?
+
+Cada procesador tiene su propia **Configuración de Lote de Procesador de Pago** con su **Procesador de Pago**. Al crear el lote, el sistema incluye únicamente los cobros de ese procesador, aunque acrediten en la misma cuenta bancaria.
+
 ## Procesos
 
 ### ¿En el Cierre de Caja de Punto de Venta qué muestra el campo “Diferencia Monto”?

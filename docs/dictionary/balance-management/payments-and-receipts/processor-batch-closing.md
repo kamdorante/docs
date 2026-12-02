@@ -84,6 +84,7 @@ Se necesita cerrar el lote del día del procesador de tarjetas combinando los co
 - La **Fecha del Documento** determina el período contable del lote. Usarla con cuidado cuando se cierran lotes retroactivos para que no afecte períodos ya cerrados.
 - Si el procesador tiene varias **cuentas bancarias** habilitadas en su configuración, el lote generado usará la cuenta que corresponda a cada cobro según la configuración de la caja. Si se indica *Cuenta Bancaria* como filtro, solo se incluyen los cobros que acreditan en esa cuenta.
 - El **Método de Pago** permite separar, por ejemplo, crédito y débito: generando dos lotes distintos con este filtro. Esto es útil cuando el procesador aplica tarifas o programas de acreditación distintos para cada método.
+- Si la caja trabaja con varios procesadores, ejecutar el proceso **una vez por cada procesador** indicando **Procesador de Pagos**, para obtener un lote separado por cada uno. Ver [Múltiples Procesadores de Pago en el Punto de Venta](../../pdv-management/multiple-payment-processors).
 - El proceso **no calcula** la tarifa ni la retención; solo agrupa los cobros. Estos importes deben cargarse manualmente en el lote o mediante un proceso complementario.
 
 ## Ventanas relacionadas

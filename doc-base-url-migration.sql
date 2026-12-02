@@ -1174,3 +1174,9 @@ UPDATE AD_Browse SET DocBaseURL = '/dictionary/balance-management/bank-operation
 
 -- Depósito de Cheques (AD_Menu)
 UPDATE AD_Menu SET DocBaseURL = '/dictionary/balance-management/bank-operations/check-deposit' WHERE AD_Menu_ID = 2000134;
+
+-- === Punto de Venta / Múltiples Procesadores de Pago ===
+-- Nota: IDs tomados del MCP de Solop (ver con el MCP de la instancia destino antes de ejecutar). Falta AD_Menu_ID de cada menú.
+
+-- Métodos de Pago de Tienda (AD_Window)
+UPDATE AD_Window SET DocBaseURL = '/dictionary/pdv-management/store-payment-method' WHERE AD_Window_ID = 53738;

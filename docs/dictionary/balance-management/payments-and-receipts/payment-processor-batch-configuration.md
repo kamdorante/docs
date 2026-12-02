@@ -37,6 +37,9 @@ Pestaña principal con los datos del procesador. La información relevante inclu
 - **Clave de Búsqueda**
   Identificador interno del procesador dentro del sistema.
 
+- **Procesador de Pago**
+  Procesador al que corresponde esta configuración (por ejemplo, *Fiserv 1* o *Getnet*). Los lotes nuevos toman este procesador automáticamente y solo incluyen los cobros realizados con él.
+
 - **Socio del Negocio**
   Proveedor al que se le paga la tarifa y la retención (por ejemplo, la red de tarjetas).
 
@@ -129,6 +132,7 @@ Habilitar un procesador de tarjetas nuevo:
 - El **Cargo por Retención** habitualmente lleva IVA configurado; el **Cargo por Comisión** suele no llevarlo. Validar con el área contable para asegurar la correcta registración fiscal.
 - Los **tipos de documento** deben coincidir con los tipos base esperados (factura de compra para tarifas y retenciones, factura de venta para la acreditación). Si se usan tipos incorrectos, los documentos generados pueden contabilizar mal.
 - La relación entre procesador y **cuenta bancaria** es uno-a-muchos: un procesador puede acreditar en varias cuentas. Cada cuenta debe existir y estar activa en el sistema.
+- Si en una misma caja o banco se trabaja con **varios procesadores** (o varios contratos con condiciones distintas), se debe crear **una configuración por cada procesador**, cada una con su **Procesador de Pago**. Ver [Múltiples Procesadores de Pago en el Punto de Venta](../../pdv-management/multiple-payment-processors).
 - Desactivar la configuración detiene la generación de lotes nuevos pero no afecta los lotes ya creados; estos se siguen completando con la configuración original.
 
 ## Ventanas relacionadas
@@ -137,3 +141,5 @@ Habilitar un procesador de tarjetas nuevo:
 - [Cierre de Lote de Procesador de Pagos](processor-batch-closing)
 - [Generar Cobros de Facturas de Procesador de Pagos](generate-payments-for-processor-batch-invoices)
 - [Reporte Lote de Procesador de Pagos](payment-processor-batch-payment-report)
+- [Múltiples Procesadores de Pago en el Punto de Venta](../../pdv-management/multiple-payment-processors)
+- [Métodos de Pago de Tienda](../../pdv-management/store-payment-method)

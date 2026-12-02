@@ -68,7 +68,7 @@ Pestaña principal con los datos generales del lote. Los campos relevantes son:
   Cuenta destino de la acreditación final del procesador.
 
 - **Procesador de Pagos**
-  Procesador externo que liquida el lote (por ejemplo, una red de tarjetas).
+  Procesador externo que liquida el lote (por ejemplo, una red de tarjetas). Se completa automáticamente con el procesador de la configuración de lote y determina qué cobros se incluyen.
 
 - **Fecha del Documento**
   Fecha del ciclo de liquidación.
@@ -186,6 +186,7 @@ Un punto de venta cierra caja con dos cobros de tarjeta (330 y 560) que deben li
 - Los **documentos por cobrar** se generan con la fecha del programa de pago del lote. Si se intenta generar para una fecha que no está en el programa, el sistema muestra error *"programa de pago no encontrado"*.
 - El **cargo** usado en los documentos por pagar tiene su propia cuenta contable e IVA configurables. Típicamente, la retención lleva IVA y la tarifa de procesamiento no.
 - La generación del documento por cobrar incluye automáticamente un programa de pagos de factura con la fecha de vencimiento igual a la del programa del lote; este programa se muestra desde el documento.
+- Cuando una caja opera con **varios procesadores**, cada cobro guarda el procesador utilizado y el lote solo incluye los cobros de su propio procesador. También se valida que el método de pago y la cuenta bancaria correspondan a ese procesador. Se genera un lote por cada procesador. Ver [Múltiples Procesadores de Pago en el Punto de Venta](../../pdv-management/multiple-payment-processors).
 - Para navegar del cobro al lote se usa la acción **Acercar a Lote de Procesador de Pagos** desde el cobro, y en sentido inverso desde cada línea del lote.
 
 ## Ventanas relacionadas
@@ -195,3 +196,4 @@ Un punto de venta cierra caja con dos cobros de tarjeta (330 y 560) que deben li
 - [Generar Cobros de Facturas de Procesador de Pagos](generate-payments-for-processor-batch-invoices)
 - [Reporte Lote de Procesador de Pagos](payment-processor-batch-payment-report)
 - [Pago/Cobro](payment)
+- [Múltiples Procesadores de Pago en el Punto de Venta](../../pdv-management/multiple-payment-processors)
