@@ -26,6 +26,7 @@ Documentación de referencia del diccionario de aplicación para el módulo CRM 
 - [Generar Localización de Socio del Negocio](generate-business-partner-localization)
 
 ## Funcionalidades
+- [Portal de Atención al Cliente](support-portal)
 - [País por Defecto al Crear Localización de Socio del Negocio](default-country-in-business-partner-locations)
 - [Corregir un Campo de Dirección Duplicado según el Formato de País](fix-duplicate-address-field-by-country)
-- [Control de Límite de Crédito del Socio del Negocio](business-partner-credit-limit-control)
+- [Control de Límite de Crédito del Socio del Negocio](business-partner-credit-limit-control)

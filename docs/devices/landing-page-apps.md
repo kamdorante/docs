@@ -49,7 +49,7 @@ La visibilidad de cada aplicación se define **por rol**. Para cada aplicación 
 | Aplicación | Roles que la ven |
 |---|---|
 | Interfaz nueva, Solop ERP, Versión Legacy | Todos los roles activos |
-| Atención al Cliente, Proveedores, Studio | Solo Administrador y System Administrator |
+| [Atención al Cliente](../dictionary/customer-relationship-management/support-portal), Proveedores, Studio | Solo Administrador y System Administrator |
 | Aplicación Móvil, Cliente de Aplicaciones, Actualizador de Aplicaciones | Solo Administrador y System Administrator |
 
 Si se necesita que otro rol pueda descargar alguna de las aplicaciones, se le debe otorgar acceso a esa aplicación específica.

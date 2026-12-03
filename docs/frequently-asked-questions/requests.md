@@ -56,3 +56,28 @@ Puede pasar de que al enviar correos una vez por mes de esta manera, se desactiv
 
 Para que un usuario de autenticación pueda ver “Solicitudes” en Solop ERP de otros usuarios, debe tener asignado un Socio del Negocio. Luego, ese Socio del Negocio, en la pestaña “Empleado” debe tener marcada la opción de “Agente Comercial”.
 
+## Portal de Atención al Cliente
+
+### ¿Cómo creo un ticket de soporte, error o mejora?
+
+Desde la Página de Inicio, ingresar a **Atención al Cliente** y pulsar **Nueva Solicitud** (arriba a la derecha). Completar el **Asunto** y el **Tipo**, que son los únicos campos obligatorios. Opcionalmente agregar la resolución esperada, la descripción y archivos adjuntos. Al pulsar **Crear**, el ticket queda asignado al equipo de soporte. Ver [Portal de Atención al Cliente](../dictionary/customer-relationship-management/support-portal).
+
+### ¿Cómo informo dónde ocurre el problema?
+
+En la descripción del ticket, seleccionar la **plantilla de soporte** y completar el apartado **Auditoría del documento**, pegando la auditoría copiada desde la ventana de origen.
+
+### ¿Cómo veo cuántas horas de soporte se consumieron en el mes?
+
+En el panel de control del portal, en el indicador **Horas del mes**. El panel también muestra los soportes y errores resueltos del mes, que se reinician mensualmente.
+
+### ¿Cómo sé qué tickets esperan mi validación?
+
+En el panel de control, el apartado **Tickets por validar** lista los tickets asignados a un usuario del equipo del cliente y desde cuándo lo están.
+
+### ¿Se puede crear un hilo de Discord desde un ticket?
+
+Sí, si el contrato incluye **soporte avanzado**. Desde el ticket se crea un hilo vinculado a la solicitud y luego se puede navegar a él con un clic.
+
+### ¿Se pueden cambiar varios tickets de estado a la vez?
+
+Sí. En el listado se seleccionan los tickets y se cambia el estado de forma masiva.

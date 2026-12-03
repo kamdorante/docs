@@ -28,6 +28,8 @@ Se utiliza cuando se necesita:
 
 Menú: Gestión de Relaciones → Solicitud
 
+Los clientes pueden crear y dar seguimiento a sus solicitudes desde el [Portal de Atención al Cliente](./support-portal), donde cada ticket se registra como una solicitud en esta ventana.
+
 ## Pestañas
 
 ### Solicitud
@@ -82,3 +84,11 @@ Si se requiere agregar más actualizaciones o registrar horas adicionales en una
 - El **historial de asignaciones** determina qué usuarios pueden visualizar y registrar horas en una solicitud desde el navegador [Registro de Horas en Solicitudes](./register-worked-hours). Un usuario que fue asignado en algún momento —aunque ya no sea el responsable actual— podrá registrar horas en ella.
 - Las solicitudes con estado **cerrado** no aparecen en el navegador de registro de horas. Deben reabrirse para habilitar el registro de horas adicionales.
 - Para garantizar que todos los recursos estén correctamente asignados, es recomendable verificar la pestaña **Historial** y confirmar que los usuarios involucrados en la atención estén o hayan estado asignados a la solicitud.
+
+## Ventanas relacionadas
+
+- [Portal de Atención al Cliente](./support-portal)
+- [Registro de Horas en Solicitudes](./register-worked-hours)
+- [Tipo de Solicitud Estándar](./standard-request-type)
+- [Solicitud Estándar](./standard-request)
+- [Plantilla de Notificación por Evento](./event-notice-template)
