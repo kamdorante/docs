@@ -23,6 +23,8 @@ El flujo típico es:
 5. **Imprimir Facturas** para adjuntarlas al despacho.
 6. **Generar Cobros desde Orden de Salida** al regreso del camión, para registrar los cobros al contado que trae la ronda.
 
+Cuando el reparto lo realiza un chofer con un vehículo, la Orden de Salida completa puede enviarse a una [Orden de Flete](freight-order) con el visor [Crear Orden de Flete desde Orden de Salida](create-freight-order-from-outbound-order), para que el chofer confirme las entregas desde la [Aplicación de Entrega de Flete](freight-delivery-app).
+
 ## ¿Cuándo se utiliza?
 
 Se utiliza cuando la organización necesita:
@@ -229,3 +231,6 @@ Preparar y despachar una ronda del día compuesta por tres pedidos:
 - [Red de Distribución](distribution-network)
 - [Orden de Venta](../sales-management/sales-orders/sales-order)
 - [Entregas (Cliente)](../sales-management/shipments/shipment-customer)
+- [Crear Orden de Flete desde Orden de Salida](create-freight-order-from-outbound-order)
+- [Orden de Flete](freight-order)
+- [Aplicación de Entrega de Flete](freight-delivery-app)

@@ -1180,3 +1180,13 @@ UPDATE AD_Menu SET DocBaseURL = '/dictionary/balance-management/bank-operations/
 
 -- Métodos de Pago de Tienda (AD_Window)
 UPDATE AD_Window SET DocBaseURL = '/dictionary/pdv-management/store-payment-method' WHERE AD_Window_ID = 53738;
+
+-- === Distribución / Órdenes de Flete ===
+-- Nota: IDs tomados del MCP de Solop (ver con el MCP de la instancia destino antes de ejecutar). Falta AD_Menu_ID de cada menú.
+-- La Aplicación de Entrega de Flete no tiene ventana, proceso ni navegador propio; no lleva DocBaseURL.
+
+-- Orden de Flete (AD_Window)
+UPDATE AD_Window SET DocBaseURL = '/dictionary/distribution-management/freight-order' WHERE AD_Window_ID = 53519;
+
+-- Crear Orden de Flete desde Orden de Salida (AD_Browse)
+UPDATE AD_Browse SET DocBaseURL = '/dictionary/distribution-management/create-freight-order-from-outbound-order' WHERE AD_Browse_ID = 50281;

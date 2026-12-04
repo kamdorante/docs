@@ -28,6 +28,12 @@ Este módulo incluye las herramientas para la gestión de distribución y planif
 
 - [Orden de Salida](outbound-order.md)
 
+### Órdenes de Flete
+
+- [Orden de Flete](freight-order.md)
+- [Crear Orden de Flete desde Orden de Salida](create-freight-order-from-outbound-order.md)
+- [Aplicación de Entrega de Flete](freight-delivery-app.md)
+
 ### Procesos
 
 - [Ejecución de Órdenes de Distribución](distribution-run-orders.md)

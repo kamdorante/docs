@@ -198,7 +198,7 @@ Una organización necesita mover **3 unidades** de un producto desde el almacén
 - Los **localizadores** de origen y destino se pueden dejar sin cargar si los almacenes tienen ubicación por defecto; para almacenes con ubicaciones múltiples, conviene detallarlos para que el stock caiga en el lugar correcto.
 - La **prioridad** y la **fecha prometida** son usadas por el proceso masivo *Generar Movimiento* para ordenar y filtrar las órdenes de distribución al despachar por lote.
 - Si varias órdenes de distribución del **mismo socio del negocio** comparten dirección, el proceso masivo *Generar Movimiento* puede **consolidarlas** en un único movimiento marcando la opción *Consolidar en un Documento*.
-- El **transportista** y la **regla de costo de flete** son opcionales pero conviene registrarlos cuando el traslado se despacha con un tercero, para poder generar la orden de flete asociada más adelante.
+- El **transportista** y la **regla de costo de flete** son opcionales pero conviene registrarlos cuando el traslado se despacha con un tercero, para poder generar la [Orden de Flete](freight-order) asociada más adelante.
 
 ## Ventanas relacionadas
 
@@ -211,3 +211,4 @@ Una organización necesita mover **3 unidades** de un producto desde el almacén
 - [Red de Distribución](distribution-network)
 - [Disponibles para Promesas — Mostrar Detalle](../material-management/available-to-promise-detail)
 - [Reservas de Productos](../material-management/product-reservations)
+- [Orden de Flete](freight-order)
