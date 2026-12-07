@@ -197,6 +197,17 @@ Posee una validez en dos dimensiones:
 4. Confirmar selección y método de emisión (ej.: web service).
 5. El sistema mostrará el rango y cantidad de CFE disponibles.
 
+### 3. Vincular el CAE a otras sucursales
+
+Para que una sucursal nueva pueda emitir con un CAE ya cargado:
+
+1. Ir a **Panel de Control > CAE** y ubicar el CAE del tipo de CFE que se necesita.
+2. Pulsar el ícono **Vincular a otras sucursales**.
+3. En **Sucursales del CAE**, pulsar **Editar** sobre el rango, buscar la sucursal nueva y pulsar **Agregar**.
+4. Pulsar **Guardar**.
+
+El vínculo se hace CAE por CAE (tipo de CFE por tipo de CFE). Ver [Vincular un CAE a Otras Sucursales](../dictionary/electronic-billing/link-cae-to-branches).
+
 ---
 
 ## 11. Vencimiento de CAE

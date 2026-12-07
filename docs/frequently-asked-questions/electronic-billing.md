@@ -164,6 +164,20 @@ Entonces se deben realizar 2 acciones:
 
 * Anular las secuencias del cae viejo en InvoiCy para los números no utilizados.
 
+### ¿Cómo agrego una sucursal nueva a un CAE ya cargado en InvoiCy?
+
+Cuando se crea una sucursal nueva, no hace falta importar otro CAE: se vincula la sucursal a los CAE que la empresa ya tiene, uno por cada tipo de CFE que la sucursal va a emitir.
+
+1. En InvoiCy, ir a **Panel de Control → CAE**.
+2. Ubicar el CAE del tipo de CFE que se necesita (por ejemplo, Nota de Crédito de e-Factura).
+3. Pulsar el ícono **Vincular a otras sucursales**.
+4. En la pantalla **Sucursales del CAE**, pulsar **Editar** sobre el rango.
+5. Buscar la sucursal nueva y pulsar **Agregar**.
+6. Pulsar **Guardar**.
+7. Repetir con el resto de los tipos de CFE (e-Factura, e-Ticket, notas de crédito, contingencia).
+
+Si falta vincular algún tipo, al emitirlo aparece el error *607 Ninguna CAE autorizada encontrada*. Más detalle en [Vincular un CAE a Otras Sucursales](../dictionary/electronic-billing/link-cae-to-branches).
+
 ### Evaluar que hacer con el CAE si había un cae previo si se vence o termina
 
 Solop ERP gestiona las secuencia de los documentos que envía a InvoiCy, entonces.

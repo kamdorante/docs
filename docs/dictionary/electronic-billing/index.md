@@ -23,6 +23,7 @@ Documentación de referencia del diccionario de aplicación para el módulo de F
 - [Retenciones en Facturación Electrónica](retentions-electronic-billing)
 - [Comentario Fiscal y Adenda Genérica en CFE](fiscal-comment-adenda)
 - [Personalizar Mensajes de E-mail al Receptor del CFE (Invoicy)](customize-invoicy-email-messages)
+- [Vincular un CAE a Otras Sucursales (Invoicy)](link-cae-to-branches)
 - [Funcionalidades Complementarias](complementary-features)
 
 ## Ventanas
