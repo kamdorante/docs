@@ -44,6 +44,7 @@ Documentación de referencia del diccionario de aplicación para el módulo de G
 - [Cierre de Ejercicio](processes/fiscal-year-end)
 - [Consultar Tasa de Cambio al BCU](processes/currency-arbitration)
 - [Generar Cargo desde Cuenta Contable](processes/generate-charge-from-account)
+- [Verificar Árbol](processes/verify-tree)
 
 ## Informes Financieros
 ### Ventanas

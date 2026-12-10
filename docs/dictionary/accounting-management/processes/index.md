@@ -17,4 +17,5 @@ Procesos especiales de gestión contable.
 - [Cierre de Ejercicio](fiscal-year-end)
 - [Consultar Tasa de Cambio al BCU](currency-arbitration)
 - [Generar Cargo desde Cuenta Contable](generate-charge-from-account)
+- [Verificar Árbol](verify-tree)
 

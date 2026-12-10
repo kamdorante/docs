@@ -1190,3 +1190,9 @@ UPDATE AD_Window SET DocBaseURL = '/dictionary/distribution-management/freight-o
 
 -- Crear Orden de Flete desde Orden de Salida (AD_Browse)
 UPDATE AD_Browse SET DocBaseURL = '/dictionary/distribution-management/create-freight-order-from-outbound-order' WHERE AD_Browse_ID = 50281;
+
+-- === Gestión Contable / Verificar Árbol ===
+-- Nota: IDs tomados del MCP de Solop (ver con el MCP de la instancia destino antes de ejecutar). Falta AD_Menu_ID de cada menú.
+
+-- Verificar Árbol (AD_Process)
+UPDATE AD_Process SET DocBaseURL = '/dictionary/accounting-management/processes/verify-tree' WHERE AD_Process_ID = 235;

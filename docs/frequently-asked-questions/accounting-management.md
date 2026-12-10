@@ -23,11 +23,29 @@ Si un período se cierra “Permanentemente”, luego no se puede volver a abrir
 Para gestionar diferentes cuentas contables definidas para un impuesto, como por ejemplo si es un Impuesto de GASTO o de VENTA, se debe marcar el check en la Tasa de Impuesto. 
 
 En el caso que una cuenta quede sin número y por fuera del árbol en Elemento Contable. El problema con esta cuenta será que ha sido incorrectamente creada (qued sin tener definido el MENÚ). 
-Es una funcionalidad del sistema que lo necesita para que se pueda ver en el árbol. cuando pasa esto hay que verificar si tiene bien definido el Árbol en el elemento contable (Cuenta contable).
+Es una funcionalidad del sistema que lo necesita para que se pueda ver en el árbol. cuando pasa esto hay que verificar si tiene bien definido el Árbol en el elemento contable (Cuenta contable). Si el árbol tiene configurada la Columna de Orden, también se puede ejecutar el proceso **Verificar Árbol**, que incorpora al árbol las cuentas faltantes y les asigna la cuenta padre según el código (ver [Verificar Árbol](../dictionary/accounting-management/processes/verify-tree)).
 
 ::: tip
 Seguramente esto sucedió debido a que se creó manualmente sin "Copiar Cuenta" por lo que no se está seteando el menú por defecto. 
 :::
+
+### ¿Cómo se ordenan las cuentas del árbol del Elemento Contable y se asigna la cuenta padre según el código?
+
+Se hace con el proceso **Verificar Árbol**, desde la ventana **Árbol e Imagen de Nodo**. Para que funcione, el árbol debe tener configuradas la **Columna Padre** y la **Columna de Orden**:
+
+1. En **Árbol e Imagen de Nodo**, abrir el árbol del Elemento Contable y completar **Columna Padre** y **Columna de Orden**.
+2. Pulsar el botón **Verificar Árbol**.
+3. Revisar el resultado en **Elemento Contable**: cada cuenta queda bajo la cuenta padre que corresponde a su código (la 11 bajo la 1, la 111 bajo la 11, etc.) y ordenada. Las cuentas que no estaban en el árbol se agregan.
+
+::: tip
+Una cuenta cuya cuenta superior no existe (por ejemplo la 70 sin una cuenta 7) queda en el primer nivel. Las cuentas acumulativas sin hijas no se muestran en el árbol.
+:::
+
+::: warning
+La verificación reasigna todo automáticamente: los cambios manuales de cuenta padre u orden se pierden. Solo aplica a árboles de **Elemento Contable**; en árboles de productos, socios de negocio u otros no se asigna la cuenta padre por la columna de orden. Si el árbol no se actualiza visualmente, reiniciar el caché.
+:::
+
+Más detalle en [Verificar Árbol](../dictionary/accounting-management/processes/verify-tree).
 
 ### La factura de proveedor contabiliza IVA Ventas en lugar de IVA Compras
 
