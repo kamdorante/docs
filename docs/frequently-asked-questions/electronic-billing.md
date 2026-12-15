@@ -380,7 +380,7 @@ En estos casos que se genera un DxC manualmente desde la ventana, se debe intent
 
 ### ¿Cómo se descarga el archivo .txt que genera un reporte/formato para DGI (por ejemplo, Formato 2181)?
 
-Al ejecutar el botón del proceso correspondiente (por ejemplo "DGI 2181" o el botón que genera el .txt), el archivo queda adjunto al registro. Para verlo, hay que desplegar el panel lateral derecho de la ventana con la flechita azul y luego abrir el ícono de clip (Adjuntos), que muestra la cantidad de archivos adjuntos disponibles.
+Al ejecutar el botón que genera el .txt (por ejemplo "UY_PDGI2181_Txt"), el archivo queda adjunto al registro. Para verlo, hay que desplegar el panel lateral derecho de la ventana con la flechita azul y luego abrir el ícono de clip (Adjuntos), que muestra la cantidad de archivos adjuntos disponibles.
 
 ![Panel lateral con flecha e ícono de adjuntos](/assets/img/docs/frequently-asked-questions/fra-asked-image4.png)
 
