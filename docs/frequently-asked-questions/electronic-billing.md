@@ -377,3 +377,13 @@ Cuando una factura está en Estado "Borrador" (por ej. si se generó manualmente
 En estos casos que se genera un DxC manualmente desde la ventana, se debe intentar "Preparar". esto se realiza desde el proceso de Completar.
 
 *Al preparar se crea automáticamente las Líneas CFE.
+
+### ¿Cómo se descarga el archivo .txt que genera un reporte/formato para DGI (por ejemplo, Formato 2181)?
+
+Al ejecutar el botón del proceso correspondiente (por ejemplo "DGI 2181" o el botón que genera el .txt), el archivo queda adjunto al registro. Para verlo, hay que desplegar el panel lateral derecho de la ventana con la flechita azul y luego abrir el ícono de clip (Adjuntos), que muestra la cantidad de archivos adjuntos disponibles.
+
+![Panel lateral con flecha e ícono de adjuntos](/assets/img/docs/frequently-asked-questions/fra-asked-image4.png)
+
+Al abrir el ícono de clip se despliega la pestaña **Adjuntos**, donde aparece el archivo .txt generado por el proceso, disponible para descargar (ícono de nube) o compartir.
+
+![Pestaña de Adjuntos con el archivo .txt generado](/assets/img/docs/frequently-asked-questions/fra-asked-image5.png)
